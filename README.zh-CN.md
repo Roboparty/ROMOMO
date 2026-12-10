@@ -1,80 +1,127 @@
-﻿# ROMOMO 开源资料
+﻿<div align="center">
 
-[![硬件许可](https://img.shields.io/badge/license-CERN--OHL--W--2.0-2f9e44?style=flat-square)](LICENSE) [![文档许可](https://img.shields.io/badge/docs-CC--BY--SA--4.0-0b7285?style=flat-square)](https://creativecommons.org/licenses/by-sa/4.0/) [![模组数量](https://img.shields.io/badge/modules-8-2f9e44?style=flat-square)](https://github.com/Roboparty/ROMOMO)
+# ROMOMO 开源关节模组
 
-RoboParty / ROMOMO 关节模组的公开文档、规格资料和测试报告。
+<img src="assets/motor-exploded-cropped.gif" alt="ROMOMO 关节模组结构爆炸图" width="640">
 
-[English README](README.md) · [浏览仓库文件](https://github.com/Roboparty/ROMOMO/tree/master)
+<br>
 
-![ROMOMO 关节模组爆炸图](motor-exploded-cropped.gif)
+[![模组数量](https://img.shields.io/badge/Modules-8-1971c2?style=flat-square)](#介绍)
+[![官网模组产品页](https://img.shields.io/badge/Product-ROMOMO-0b7285?style=flat-square)](https://roboparty.com/products/ROMOMO)
+[![开源协议](https://img.shields.io/badge/License-CERN--OHL--W--2.0%20%26%20CC--BY--SA--4.0-2f9e44?style=flat-square)](LICENSES.md)
 
-## 关键参数
+[English](README.md) · [文档手册](#文档手册) · [目录与下载](#目录与下载) · [许可声明](#许可声明)
 
-| 模组 | 额定电压 | 减速比 | 额定转速 | 峰值转速 | 额定转矩 | 峰值转矩 | 资料状态 |
-|---|---:|---:|---:|---:|---:|---:|---|
-| RMM10062-2E | 48 V | 22 | 80 RPM | 130 RPM | 44 N·m | 160 N·m | 测试报告 + 规格书 + 3D |
-| RMM6562-2E | 48 V | 19.5 | 60 RPM | 200 RPM | 10 N·m | 35 N·m | 测试报告 + 规格书 + 3D |
-| RMM8463-2E | 48 V | 20 | 60 RPM | 155 RPM | 20 N·m | 68 N·m | 规格书 + 3D |
-| RMM5552-2C | 48 V | 36 | 153 RPM | 189 RPM | 9 N·m | 30 N·m | 规格书 + 3D |
-| EDU5552-2C | 48 V | 36 | 153 RPM | 189 RPM | 9 N·m | 30 N·m | 规格书 + 3D |
-| EDU5747-2C | 48 V | 10 | 330 RPM | 410 RPM | 3 N·m | 7 N·m | 规格书 + 3D |
-| EDU5757-2C | 48 V | 42 | 60 RPM | 117 RPM | 9 N·m | 30 N·m | 规格书 + 3D |
-| EDU12055-2C | 48 V | 9 | 167 RPM | 200 RPM | 40 N·m | 120 N·m | 规格书 + 3D |
+</div>
 
-> 参数来自仓库中的规格书和测试报告。`—` 表示对应公开规格中未列出该数据。
+## 介绍
 
-## 资料关系
+ROMOMO 是 [RoboParty（萝博派对）](https://roboparty.com/products/ROMOMO) 开源的关节模组，身形紧凑、扭矩强劲。涵盖 **RMM** 与 **EDU** 两大系列共 **8 款**模组，最高峰值转矩可达 **160 N·m**（RMM10062），适配人形机器人多关节及科研教育场景。
 
-```mermaid
-flowchart LR
-    A[ROMOMO 资料] --> B[模组资料]
-    A --> C[通用文档]
-    A --> D[测试依据]
-    B --> B1[RMM 系列]
-    B --> B2[EDU 系列]
-    B1 --> B1a[RMM10062 / 6562 / 8463 / 5552]
-    B2 --> B2a[EDU5552 / 5747 / 5757 / 12055]
-    C --> C1[CAN-FD 协议]
-    C --> C2[硬件介绍]
-    C --> C3[上位机手册]
-    D --> D1[测试报告]
-    D --> D2[Pre-DV 测试内容]
-    D --> D3[测试用例]
-```
+- **高扭矩小体积**：紧凑轻量化机身释放强劲扭矩，适配人形机器人手腕、颈部、双臂、肩膀、腰部、大腿及小腿等多关节安装。
+- **抱箍固定**：采用抱箍式安装结构，拆装便捷，关节对位固定稳定可靠。
+- **中空走线**：中心预留中空走线通道，整机布线整洁不外露。
+- **全开源生态**：硬件图纸、3D 模型（STEP）与规格测试资料完全开放，便于调参调控、整机集成与二次开发。
 
-## 目录结构
+
+### RMM 系列
+
+高性能关节模组，全系搭载双绝对值编码器（17 / 19 bit）。`2E` 型号支持 CAN FD / EtherCAT 双总线与中空走线，`2C` 型号支持 CAN FD。
+
+| 型号 | 适配部位 | 尺寸 / 重量 | 减速比 | 额定 / 峰值转速 | 额定 / 峰值转矩 | 资料直达 |
+|---|---|---|---:|---:|---:|---|
+| [**RMM10062-2E**](modules/RMM10062/) | 腰部 · 大腿 | Φ100×61.7 mm · ≤1260 g | 22 | 80 / 130 RPM | 44 / 160 N·m | [规格书](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [测试报告](modules/RMM10062/RMM10062-2E-Test-Report-V1.0.pdf) |
+| [**RMM8463-2E**](modules/RMM8463/) | 肩膀 · 大腿 | Φ84×63 mm · < 800 g | 20 | 60 / 155 RPM | 20 / 68 N·m | [规格书](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) |
+| [**RMM6562-2E**](modules/RMM6562/) | 颈部 · 双臂 · 小腿 | Φ65×61.2 mm · 520 g | 19.5 | 60 / 200 RPM | 10 / 35 N·m | [规格书](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [测试报告](modules/RMM6562/RMM6562-2E-Test-Report-V1.0.pdf) |
+| [**RMM5552-2C**](modules/RMM5552/) | 手腕 | Φ55×52 mm · ≤380 g | 36 | 153 / 189 RPM | 9 / 30 N·m | [规格书](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) |
+
+### EDU 系列
+
+面向教育与科研场景的关节模组，全系采用 CAN FD 总线。
+
+| 型号 | 尺寸 / 重量 | 减速比 | 额定 / 峰值转速 | 额定 / 峰值转矩 | 资料直达 |
+|---|---|---:|---:|---:|---|
+| [**EDU12055-2C**](modules/EDU12055/) | Φ120×55.5 mm · 1420 g | 9 | 167 / 200 RPM | 40 / 120 N·m | [规格书](modules/EDU12055/EDU12055-2C-Spec-V1.0.pdf) · [STEP](modules/EDU12055/EDU12055-2C-V1.0.STEP) |
+| [**EDU5757-2C**](modules/EDU5757/) | Φ57×56.5 mm · 416 g | 42 | 60 / 117 RPM | 9 / 30 N·m | [规格书](modules/EDU5757/EDU5757-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5757/EDU5757-2C-V1.0.STEP) |
+| [**EDU5552-2C**](modules/EDU5552/) | Φ55×52 mm · ≤380 g | 36 | 153 / 189 RPM | 9 / 30 N·m | [规格书](modules/EDU5552/EDU5552-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5552/EDU5552-2C-V1.0.STEP) |
+| [**EDU5747-2C**](modules/EDU5747/) | Φ57×47 mm · 310 g | 10 | 330 / 410 RPM | 3 / 7 N·m | [规格书](modules/EDU5747/EDU5747-2C-Spec-V1.0.pdf) · [STEP](modules/EDU5747/EDU5747-2C-V1.0.STEP) |
+
+> 以上参数均核对自 [`modules/`](modules/) 目录中各型号公开规格书与测试报告；峰值参数对应短时工况，具体结构加工与电气选型请以对应型号官方规格书为准。
+
+
+## 文档手册
+
+| 分类 | 文档 | 版本 / 日期 | 内容概要 |
+|---|---|---|---|
+| **通用文档** | [CAN-FD 通信协议手册](docs/CAN-FD-Protocol-Manual-V0.4.pdf) | V0.4 · 2026-10-08 | 自定义 CAN-FD 协议帧格式、控制模式与状态反馈定义 |
+| **通用文档** | [RMM 关节模组硬件介绍](docs/RMM-Hardware-Introduction-V1.0.pdf) | V1.0 · 2026-10-13 | RMM 系列硬件架构、驱动板及双总线接口说明 |
+| **通用文档** | [上位机使用手册](docs/Host-Software-User-Manual-V1.0.pdf) | V1.0 · 2026-10 | 配套上位机软件安装、参数标定与调试流程 |
+| **测试规范** | [Pre-DV 测试内容规范](test/Pre-DV-Test-Specification-V1.0.pdf) | V1.0 · 2026-08-31 | Pre-DV 阶段机械、电气与控制验证项目及判定标准 |
+| **测试规范** | [关节模组测试用例](test/Pre-DV-Test-Cases-V1.0.pdf) | V1.0 · 2026-08-31 | RoboParty 关节模组 Pre-DV 测试用例清单 |
+
+
+## 目录与下载
+
+### 仓库结构
+
+| 目录 | 说明 |
+|---|---|
+| [`modules/`](modules/) | 8 款模组独立子目录，均含规格书（PDF）与 3D 模型（STEP），`RMM10062` / `RMM6562` 另含测试报告 |
+| [`docs/`](docs/) | 全系列通用的协议手册、硬件介绍与上位机使用文档 |
+| [`test/`](test/) | Pre-DV 阶段测试内容规范与测试用例清单 |
+
+<details>
+<summary>展开完整目录树</summary>
 
 ```text
-RMM10062/                     RMM10062 规格书 + 3D 模型 + 测试报告
-RMM6562/                      RMM6562 规格书 + 3D 模型 + 测试报告
-RMM8463/                      RMM8463 规格书 + 3D 模型
-RMM5552/                      RMM5552 规格书 + 3D 模型
-EDU5552/                      EDU5552 规格书 + 3D 模型
-EDU5747/                      EDU5747 规格书 + 3D 模型
-EDU5757/                      EDU5757 规格书 + 3D 模型
-EDU12055/                     EDU12055 规格书 + 3D 模型
-CANFD协议手册.pdf              CAN-FD 协议手册
-RMM关节模组硬件介绍-V261013.pdf  关节模组硬件介绍
-上位机使用手册.pdf              上位机使用手册
-关节模组Pre-DV_测试内容_V1.0.pdf  Pre-DV 测试内容
-萝博派对关节模组测试用例v1.0.pdf  关节模组测试用例
+ROMOMO/
+├── docs/
+│   ├── CAN-FD-Protocol-Manual-V0.4.pdf
+│   ├── Host-Software-User-Manual-V1.0.pdf
+│   └── RMM-Hardware-Introduction-V1.0.pdf
+├── test/
+│   ├── Pre-DV-Test-Cases-V1.0.pdf
+│   └── Pre-DV-Test-Specification-V1.0.pdf
+├── modules/
+│   ├── RMM10062/   (spec + STEP + test report)
+│   ├── RMM8463/    (spec + STEP)
+│   ├── RMM6562/    (spec + STEP + test report)
+│   ├── RMM5552/    (spec + STEP)
+│   ├── EDU12055/   (spec + STEP)
+│   ├── EDU5757/    (spec + STEP)
+│   ├── EDU5552/    (spec + STEP)
+│   └── EDU5747/    (spec + STEP)
+├── LICENSE
+├── LICENSES.md
+├── README.md
+└── README.zh-CN.md
 ```
 
-每个模组目录包含规格书（`*规格书.pdf`）与 STEP 3D 模型（`*关节模组电机.STEP`）；有测试依据的模组另含测试报告。
+</details>
 
-STEP 模型使用 **Git LFS** 管理。克隆前请先安装（`git lfs install`）；若普通 clone 后模型缺失，执行 `git lfs pull`。
+### 克隆仓库
 
-## 范围
+> 本仓库中的 8 份 STEP 3D 模型通过 **Git LFS** 管理，克隆前请先安装并启用 Git LFS。
 
-本仓库只包含文档、3D 模型和测试资料，不包含软件、固件或源代码。代码根据对应代码仓库声明的 `GPL-3.0-only` 许可证单独授权。
+```bash
+git lfs install
+git clone https://github.com/Roboparty/ROMOMO.git
+```
 
-## 许可证
+如果已通过普通方式克隆但 STEP 模型缺失，请在仓库根目录执行：
 
-RoboParty 自有硬件设计（机械 CAD/STEP 模型、技术图纸、模组规格书及制造文件）采用 [CERN-OHL-W-2.0](LICENSE)。说明文档、图片与测试资料采用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。第三方文件保留原有许可条款，具体适用范围见 [LICENSES.md](LICENSES.md)。
+```bash
+git lfs pull
+```
 
-上述协议不授予商标、专利、隐私、肖像或第三方内容相关权利。RoboParty、Roboto Origin 及相关产品标识仍受适用的商标规则约束。
+## 许可声明
 
-## 免责声明
+| 资料范围 | 适用协议 | 备注 |
+|---|---|---|
+| **硬件设计**（STEP 模型、技术图纸、规格书及制造文件） | [CERN-OHL-W-2.0](LICENSE) | 完整范围见 [LICENSES.md](LICENSES.md) |
+| **文档与测试资料**（README、图片、手册、测试报告与用例） | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 完整范围见 [LICENSES.md](LICENSES.md) |
+| **软件、固件与源代码** | `GPL-3.0-only` | 本仓库不包含代码，详见对应代码仓库声明 |
 
-资料按现状提供，仅供参考、开发和测试使用。测试报告和测试用例不构成安全保证、性能保证或适用于特定用途的保证。使用前请结合实际硬件、软件版本和运行环境独立验证。
+第三方及供应商文件保留原有许可条款。上述协议不授予商标、专利、隐私或肖像权，RoboParty、Roboto Origin 及相关产品标识仍受适用商标规则约束。
 
+> **免责声明**：本仓库资料按现状提供，仅供参考、开发与测试使用。测试报告和测试用例不构成安全保证、性能保证或适用于特定用途的保证，使用前请结合实际硬件、软件版本与运行环境独立验证。
