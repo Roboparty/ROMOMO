@@ -18,7 +18,7 @@
 
 ## Introduction
 
-ROMOMO is a high-performance open-source joint module lineup by [RoboParty](https://roboparty.com/products/ROMOMO), featuring a compact form factor and strong torque output, with peak torque of up to **160N·m**.
+ROMOMO is a series of high-performance open-source joint modules by [RoboParty](https://roboparty.com/products/ROMOMO), featuring a compact form factor and strong torque output, with peak torque of up to **160N·m**.
 
 - **Compact, High-Torque**: A compact, lightweight body delivers strong torque, suited to humanoid wrist, neck, arm, shoulder, waist, thigh, and calf joints.
 - **Clamp Mounting**: Clamp-style mounting for quick assembly and disassembly, with stable and reliable joint alignment.
