@@ -25,6 +25,8 @@ ROMOMO is a series of high-performance open-source joint modules by [RoboParty](
 - **Hollow-Shaft Routing**: A central hollow passage keeps cabling clean and fully enclosed.
 - **Open-Source Ecosystem**: Hardware drawings, 3D models (STEP), and specification/test materials are open for tuning, system integration, and further development.
 
+https://github.com/user-attachments/assets/838467ad-2f95-4025-b600-2b2936c11b17
+
 ## Joint Modules
 
 RMM series joint modules with dual encoders. `2E` models support dual CAN FD / EtherCAT buses and hollow-shaft routing; `2C` models support CAN FD.

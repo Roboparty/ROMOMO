@@ -25,6 +25,8 @@ ROMOMO 是 [RoboParty（萝博派对）](https://roboparty.com/products/ROMOMO) 
 - **中空走线**：中心预留中空走线通道，整机布线整洁不外露。
 - **开源生态**：开放硬件图纸、3D 模型（STEP）与规格测试资料，便于调参调控、整机集成与二次开发。
 
+https://github.com/user-attachments/assets/838467ad-2f95-4025-b600-2b2936c11b17
+
 ## 关节模组
 
 RMM 系列关节模组，采用双编码器。`2E` 型号支持 CAN FD / EtherCAT 双总线与中空走线，`2C` 型号支持 CAN FD。
