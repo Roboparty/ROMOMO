@@ -36,7 +36,7 @@ RMM 系列关节模组，采用双编码器。`2E` 型号支持 CAN FD / EtherCA
 | ------------------------------------ | -------------------- | ----: | ----------: | ---------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22   | 80/130RPM  | 44/160N·m | [规格书](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [硬件图纸](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [负载报告](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.zh-CN.xlsx) |
 | [**RMM8463-2E**](modules/RMM8463/)   | Φ84×63mm · &lt;800g  | 20   | 60/155RPM  | 20/68N·m  | [规格书](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [硬件图纸](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [负载报告](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
-| [**RMM6562-2E**](modules/RMM6562/)   | Φ65×62mm · &lt;520g    | 19.5 | 60/200RPM  | 10/35N·m  | [规格书](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [负载报告](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
+| [**RMM6562-2E**](modules/RMM6562/)   | Φ65×62mm · &lt;520g    | 19.5 | 60/200RPM  | 10/35N·m  | [规格书](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [硬件图纸](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [负载报告](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
 | [**RMM5552-2C**](modules/RMM5552/)   | Φ55×52mm · &lt;380g     | 36   | 153/189RPM | 9/30N·m   | [规格书](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [负载报告](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.zh-CN.xlsx)       |
 
 
@@ -48,7 +48,7 @@ RMM 系列关节模组，采用双编码器。`2E` 型号支持 CAN FD / EtherCA
 
 ### 1. 上位机调试
 
-从 [ROMOMO-GUI](https://github.com/Roboparty/ROMOMO-GUI) 下载上位机程序 RoboDrive。使用预编译版时，直接运行可执行文件即可，无需在 Qt Creator 中打开源码工程。
+从 [ROMOMO-GUI](https://github.com/Roboparty/ROMOMO-GUI) 下载上位机程序 RoboDrive，直接运行可执行文件即可。
 
 按 [CAN FD 连接指南](docs/Quick-Start-CAN-FD.zh-CN.pdf) 或 [USB 串口连接指南](docs/Quick-Start-Serial.zh-CN.pdf) 接线并扫描模组。参数配置、运动测试和固件升级详见 [上位机使用手册](docs/Host-Software-User-Manual-V1.1.zh-CN.docx)。
 
@@ -80,7 +80,7 @@ pip install romomo-motors
 
 | 目录                     | 说明                                |
 | ---------------------- | --------------------------------- |
-| [`modules/`](modules/) | 4 款 RMM 模组的规格书、STEP 模型和负载测试报告，以及 RMM10062 和 RMM8463 的硬件图纸 |
+| [`modules/`](modules/) | 4 款 RMM 模组的规格书、STEP 模型和负载测试报告，以及 RMM10062、RMM8463 和 RMM6562 的硬件图纸 |
 | [`docs/`](docs/)       | 连接指南、CAN FD 协议手册、RoboDrive 上位机手册、硬件介绍和固件升级故障排查 |
 
 
@@ -105,7 +105,7 @@ ROMOMO/
 ├── modules/
 │   ├── RMM10062/   (规格书 + STEP + 硬件图纸 + 负载测试报告)
 │   ├── RMM8463/    (规格书 + STEP + 硬件图纸 + 负载测试报告)
-│   ├── RMM6562/    (规格书 + STEP + 负载测试报告)
+│   ├── RMM6562/    (规格书 + STEP + 硬件图纸 + 负载测试报告)
 │   └── RMM5552/    (规格书 + STEP + 负载测试报告)
 ├── LICENSE
 ├── LICENSES.md
