@@ -67,7 +67,7 @@ Integrate the modules into your own control programs: enable/disable modules ove
 | **Troubleshooting** | [Firmware Upgrade Troubleshooting](docs/Firmware-Upgrade-Troubleshooting.en.pdf) | 2026-12-02 | Fixes for serial or CAN FD upgrade timeouts and undetected modules |
 | **Quick Start** | [USB Serial Connection Guide](docs/Quick-Start-Serial.en.pdf) | 2026-11-24 | Connect a module over USB serial and scan for it in the host software |
 | **Quick Start** | [CAN FD Connection Guide](docs/Quick-Start-CAN-FD.en.pdf) | 2026-11-24 | Connect a module over CAN FD and scan for it in the host software |
-| **Manual** | [RMM Hardware Introduction (Chinese)](docs/RMM-Hardware-Introduction-V1.0.docx) | V1.0 · 2026-11-18 | RMM series hardware architecture, driver boards, and dual-bus interfaces |
+| **Manual** | [RMM Hardware Introduction](docs/RMM-Hardware-Introduction-V1.0.docx) | V1.0 · 2026-11-18 | RMM series hardware architecture, driver boards, and dual-bus interfaces |
 
 ## Repository and Download
 
@@ -76,7 +76,7 @@ Integrate the modules into your own control programs: enable/disable modules ove
 | Directory | Contents |
 |---|---|
 | [`modules/`](modules/) | Specs, STEP models, and load test reports for all 4 modules, plus hardware drawings for RMM10062 and RMM8463 |
-| [`docs/`](docs/) | English and Chinese guides, manuals, and firmware upgrade troubleshooting, plus a hardware introduction in Chinese |
+| [`docs/`](docs/) | Connection guides, CAN FD protocol manual, RoboDrive user manual, hardware introduction, and firmware upgrade troubleshooting |
 
 <details>
 <summary>Show full directory tree</summary>

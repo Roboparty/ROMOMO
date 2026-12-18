@@ -81,7 +81,7 @@ pip install romomo-motors
 | 目录                     | 说明                                |
 | ---------------------- | --------------------------------- |
 | [`modules/`](modules/) | 4 款 RMM 模组的规格书、STEP 模型和负载测试报告，以及 RMM10062 和 RMM8463 的硬件图纸 |
-| [`docs/`](docs/)       | 中英文连接指南、协议手册、上位机手册和固件升级故障排查，以及中文版硬件介绍 |
+| [`docs/`](docs/)       | 连接指南、CAN FD 协议手册、RoboDrive 上位机手册、硬件介绍和固件升级故障排查 |
 
 
 <details class="orca-details">
