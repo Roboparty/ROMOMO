@@ -1,2 +1,0 @@
-*.STEP filter=lfs diff=lfs merge=lfs -text
-*.step filter=lfs diff=lfs merge=lfs -text
