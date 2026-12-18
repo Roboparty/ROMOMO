@@ -9,7 +9,7 @@
 <br>
 
 [![Modules](https://img.shields.io/badge/Modules-4-1971c2?style=flat-square)](#joint-modules)
-[![Product Page](https://img.shields.io/badge/Product-ROMOMO-0b7285?style=flat-square)](https://roboparty.com/products/ROMOMO)
+[![Product Page](https://img.shields.io/badge/Product-ROMOMO-0b7285?style=flat-square)](https://roboparty.com/romodynamics_actuator)
 [![License](https://img.shields.io/badge/License-CERN--OHL--W--2.0%20%26%20CC--BY--SA--4.0-2f9e44?style=flat-square)](LICENSES.md)
 
 [中文说明](README.zh-CN.md) · [Quick Start](#quick-start) · [Documentation](#documentation) · [Repository and Download](#repository-and-download) · [License](#license) · [Community](#community)
@@ -18,7 +18,7 @@
 
 ## Introduction
 
-ROMOMO is a series of high-performance open-source joint modules by [RoboParty](https://roboparty.com/products/ROMOMO), featuring a compact form factor and strong torque output, with peak torque of up to **160N·m**.
+ROMOMO is a series of high-performance open-source joint modules by [RoboParty](https://roboparty.com/romodynamics_actuator), featuring a compact form factor and strong torque output, with peak torque of up to **160N·m**.
 
 - **Compact, High-Torque**: A compact, lightweight body delivers strong torque, suited to humanoid wrist, neck, arm, shoulder, waist, thigh, and calf joints.
 - **Clamp Mounting**: Clamp-style mounting for quick assembly and disassembly, with stable and reliable joint alignment.
@@ -33,18 +33,22 @@ RMM series joint modules with dual encoders. `2E` models support dual CAN FD / E
 
 | Model | Dimensions / Weight | Gear Ratio | Rated / Peak Speed | Rated / Peak Torque | Resources |
 |---|---|---:|---:|---:|---|
-| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22 | 80/130RPM | 44/160N·m | [Spec](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [Load test](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.en.xlsx) |
-| [**RMM8463-2E**](modules/RMM8463/) | Φ84×63mm · &lt;800g | 20 | 60/155RPM | 20/68N·m | [Spec](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [Load test](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.en.xlsx) |
+| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22 | 80/130RPM | 44/160N·m | [Spec](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [Hardware drawings](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [Load test](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.en.xlsx) |
+| [**RMM8463-2E**](modules/RMM8463/) | Φ84×63mm · &lt;800g | 20 | 60/155RPM | 20/68N·m | [Spec](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [Hardware drawings](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [Load test](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.en.xlsx) |
 | [**RMM6562-2E**](modules/RMM6562/) | Φ65×62mm · &lt;520g | 19.5 | 60/200RPM | 10/35N·m | [Spec](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [Load test](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.en.xlsx) |
 | [**RMM5552-2C**](modules/RMM5552/) | Φ55×52mm · &lt;380g | 36 | 153/189RPM | 9/30N·m | [Spec](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [Load test](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.en.xlsx) |
 
 > Parameters above are official nominal values, with dimensions rounded to the nearest millimeter. Peak ratings describe short-duration operation. For mechanical design and electrical selection, refer to the specification sheet of each model in [`modules/`](modules/).
+>
+> For details on EDU series joint modules, see [ROMOMO-edu](https://github.com/Roboparty/ROMOMO-edu).
 
 ## Quick Start
 
 ### 1. Host Software
 
-Download the host software RoboDrive from [ROMOMO-GUI](https://github.com/Roboparty/ROMOMO-GUI), wire up the module following the [CAN FD connection guide](docs/Quick-Start-CAN-FD.pdf) or the [USB serial connection guide](docs/Quick-Start-Serial.pdf), then scan for modules to configure parameters, run motion tests, and upgrade firmware. See the [Host Software User Manual](docs/Host-Software-User-Manual-V1.1.docx) for details.
+Download RoboDrive from [ROMOMO-GUI](https://github.com/Roboparty/ROMOMO-GUI). If you use the prebuilt version, run the executable directly. The Qt Creator instructions in the CAN FD guide apply only when running from source.
+
+Follow the [CAN FD connection guide](docs/Quick-Start-CAN-FD.en.pdf) or the [USB serial connection guide](docs/Quick-Start-Serial.en.pdf) to connect and scan for modules. See the [Host Software User Manual](docs/Host-Software-User-Manual-V1.1.en.docx) for parameter settings, motion tests, and firmware upgrades.
 
 ### 2. Python
 
@@ -52,18 +56,18 @@ Download the host software RoboDrive from [ROMOMO-GUI](https://github.com/Robopa
 pip install romomo-motors
 ```
 
-Integrate the modules into your own control programs: enable/disable modules over CAN FD, command up to 8 modules at once in MIT (impedance) control mode (position, velocity, Kp, Kd, feed-forward torque), and read back position, velocity, current, temperature, and fault codes in real time. Source code is available at [ROMOMO-pip](https://github.com/Roboparty/ROMOMO-pip), built on [roboparty_motors](https://github.com/Roboparty/roboparty_motors); see the [CAN FD Protocol Manual](docs/CAN-FD-Protocol-Manual-V1.1.docx) for the underlying protocol.
+Integrate the modules into your own control programs: enable/disable modules over CAN FD, command up to 8 modules at once in MIT (impedance) control mode (position, velocity, Kp, Kd, feed-forward torque), and read back position, velocity, current, temperature, and fault codes in real time. Source code is available at [ROMOMO-pip](https://github.com/Roboparty/ROMOMO-pip), built on [roboparty_motors](https://github.com/Roboparty/roboparty_motors); see the [CAN FD Protocol Manual](docs/CAN-FD-Protocol-Manual-V1.1.en.docx) for the underlying protocol.
 
 ## Documentation
 
 | Category | Document | Version / Date | Summary |
 |---|---|---|---|
-| **Manual** | [CAN FD Protocol Manual](docs/CAN-FD-Protocol-Manual-V1.1.docx) | V1.1 · 2026-12-08 | Custom CAN FD frame formats, control modes, and status feedback definitions |
-| **Manual** | [Host Software User Manual](docs/Host-Software-User-Manual-V1.1.docx) | V1.1 · 2026-12-08 | Configure, calibrate, and debug modules in RoboDrive |
-| **Troubleshooting** | [Firmware Upgrade Troubleshooting](docs/Firmware-Upgrade-Troubleshooting.pdf) | 2026-12-02 | Fixes for serial or CAN FD upgrade timeouts and undetected modules |
-| **Quick Start** | [USB Serial Connection Guide](docs/Quick-Start-Serial.pdf) | 2026-11-24 | Connect a module over USB serial and scan for it in the host software |
-| **Quick Start** | [CAN FD Connection Guide](docs/Quick-Start-CAN-FD.pdf) | 2026-11-24 | Connect a module over CAN FD and scan for it in the host software |
-| **Manual** | [RMM Hardware Introduction](docs/RMM-Hardware-Introduction-V1.0.docx) | V1.0 · 2026-11-18 | RMM series hardware architecture, driver boards, and dual-bus interfaces |
+| **Manual** | [CAN FD Protocol Manual](docs/CAN-FD-Protocol-Manual-V1.1.en.docx) | V1.1 · 2026-12-15 | CAN FD frame formats, control modes, model-specific ranges, and status feedback |
+| **Manual** | [Host Software User Manual](docs/Host-Software-User-Manual-V1.1.en.docx) | V1.1 · 2026-12 | Configure, calibrate, and debug modules in RoboDrive |
+| **Troubleshooting** | [Firmware Upgrade Troubleshooting](docs/Firmware-Upgrade-Troubleshooting.en.pdf) | 2026-12-02 | Fixes for serial or CAN FD upgrade timeouts and undetected modules |
+| **Quick Start** | [USB Serial Connection Guide](docs/Quick-Start-Serial.en.pdf) | 2026-11-24 | Connect a module over USB serial and scan for it in the host software |
+| **Quick Start** | [CAN FD Connection Guide](docs/Quick-Start-CAN-FD.en.pdf) | 2026-11-24 | Connect a module over CAN FD and scan for it in the host software |
+| **Manual** | [RMM Hardware Introduction (Chinese)](docs/RMM-Hardware-Introduction-V1.0.docx) | V1.0 · 2026-11-18 | RMM series hardware architecture, driver boards, and dual-bus interfaces |
 
 ## Repository and Download
 
@@ -71,8 +75,8 @@ Integrate the modules into your own control programs: enable/disable modules ove
 
 | Directory | Contents |
 |---|---|
-| [`modules/`](modules/) | Specs, 3D models (STEP), and load test reports for 4 RMM modules |
-| [`docs/`](docs/) | Connection guides, protocol manual, hardware introduction, host software manual, and upgrade troubleshooting |
+| [`modules/`](modules/) | Specs, STEP models, and load test reports for all 4 modules, plus hardware drawings for RMM10062 and RMM8463 |
+| [`docs/`](docs/) | English and Chinese guides, manuals, and firmware upgrade troubleshooting, plus a hardware introduction in Chinese |
 
 <details>
 <summary>Show full directory tree</summary>
@@ -81,17 +85,22 @@ Integrate the modules into your own control programs: enable/disable modules ove
 ROMOMO/
 ├── assets/
 ├── docs/
-│   ├── CAN-FD-Protocol-Manual-V1.1.docx
-│   ├── Firmware-Upgrade-Troubleshooting.pdf
-│   ├── Host-Software-User-Manual-V1.1.docx
-│   ├── Quick-Start-CAN-FD.pdf
-│   ├── Quick-Start-Serial.pdf
+│   ├── CAN-FD-Protocol-Manual-V1.1.en.docx
+│   ├── CAN-FD-Protocol-Manual-V1.1.zh-CN.docx
+│   ├── Firmware-Upgrade-Troubleshooting.en.pdf
+│   ├── Firmware-Upgrade-Troubleshooting.zh-CN.pdf
+│   ├── Host-Software-User-Manual-V1.1.en.docx
+│   ├── Host-Software-User-Manual-V1.1.zh-CN.docx
+│   ├── Quick-Start-CAN-FD.en.pdf
+│   ├── Quick-Start-CAN-FD.zh-CN.pdf
+│   ├── Quick-Start-Serial.en.pdf
+│   ├── Quick-Start-Serial.zh-CN.pdf
 │   └── RMM-Hardware-Introduction-V1.0.docx
 ├── modules/
-│   ├── RMM10062/   (spec + STEP + load test reports)
-│   ├── RMM8463/    (spec + STEP + load test reports)
+│   ├── RMM10062/   (spec + STEP + hardware drawings + load test reports)
+│   ├── RMM8463/    (spec + STEP + hardware drawings + load test reports)
 │   ├── RMM6562/    (spec + STEP + load test reports)
-│   ├── RMM5552/    (spec + STEP + load test reports)
+│   └── RMM5552/    (spec + STEP + load test reports)
 ├── LICENSE
 ├── LICENSES.md
 ├── README.md
@@ -102,17 +111,8 @@ ROMOMO/
 
 ### Clone the Repository
 
-> The 4 STEP 3D models in this repository are stored via **Git LFS**. Install and enable Git LFS before cloning.
-
 ```bash
-git lfs install
 git clone https://github.com/Roboparty/ROMOMO.git
-```
-
-If you cloned without Git LFS and the STEP models are missing, run this from the repository root:
-
-```bash
-git lfs pull
 ```
 
 ## License
