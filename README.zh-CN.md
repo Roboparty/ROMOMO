@@ -34,10 +34,10 @@ RMM 系列关节模组，采用双编码器。`2E` 型号支持 CAN FD / EtherCA
 
 | 型号                                   | 尺寸 / 重量              | 减速比  | 额定 / 峰值转速  | 额定 / 峰值转矩 | 资料                                                                                                                                                                         |
 | ------------------------------------ | -------------------- | ----: | ----------: | ---------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22   | 80/130RPM  | 44/160N·m | [规格书](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [硬件图纸](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [负载报告](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.zh-CN.xlsx) |
-| [**RMM8463-2E**](modules/RMM8463/)   | Φ84×63mm · &lt;800g  | 20   | 60/155RPM  | 20/68N·m  | [规格书](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [硬件图纸](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [负载报告](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
-| [**RMM6562-2E**](modules/RMM6562/)   | Φ65×62mm · &lt;520g    | 19.5 | 60/200RPM  | 10/35N·m  | [规格书](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [硬件图纸](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [负载报告](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
-| [**RMM5552-2C**](modules/RMM5552/)   | Φ55×52mm · &lt;380g     | 36   | 153/189RPM | 9/30N·m   | [规格书](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [负载报告](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.zh-CN.xlsx)       |
+| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22   | 80/130RPM  | 44/160N·m | [规格书](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [硬件图纸](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.zh-CN.xlsx) |
+| [**RMM8463-2E**](modules/RMM8463/)   | Φ84×63mm · &lt;800g  | 20   | 60/155RPM  | 20/68N·m  | [规格书](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [硬件图纸](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
+| [**RMM6562-2E**](modules/RMM6562/)   | Φ65×62mm · &lt;520g    | 19.5 | 60/200RPM  | 10/35N·m  | [规格书](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [硬件图纸](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
+| [**RMM5552-2C**](modules/RMM5552/)   | Φ55×52mm · &lt;380g     | 36   | 153/189RPM | 9/30N·m   | [规格书](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [测试报告](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.zh-CN.xlsx)       |
 
 
 > 以上为各型号官方标称参数，外形尺寸取整到毫米；峰值参数对应短时工况。具体结构加工与电气选型请参考 [`modules/`](modules/) 目录中对应型号的规格书。
@@ -80,7 +80,7 @@ pip install romomo-motors
 
 | 目录                     | 说明                                |
 | ---------------------- | --------------------------------- |
-| [`modules/`](modules/) | 4 款 RMM 模组的规格书、STEP 模型和负载测试报告，以及 RMM10062、RMM8463 和 RMM6562 的硬件图纸 |
+| [`modules/`](modules/) | 4 款 RMM 模组的规格书、STEP 模型和测试报告，以及 RMM10062、RMM8463 和 RMM6562 的硬件图纸 |
 | [`docs/`](docs/)       | 连接指南、CAN FD 协议手册、RoboDrive 上位机手册、硬件介绍和固件升级故障排查 |
 
 
@@ -103,10 +103,10 @@ ROMOMO/
 │   ├── Quick-Start-Serial.zh-CN.pdf
 │   └── RMM-Hardware-Introduction-V1.0.docx
 ├── modules/
-│   ├── RMM10062/   (规格书 + STEP + 硬件图纸 + 负载测试报告)
-│   ├── RMM8463/    (规格书 + STEP + 硬件图纸 + 负载测试报告)
-│   ├── RMM6562/    (规格书 + STEP + 硬件图纸 + 负载测试报告)
-│   └── RMM5552/    (规格书 + STEP + 负载测试报告)
+│   ├── RMM10062/   (规格书 + STEP + 硬件图纸 + 测试报告)
+│   ├── RMM8463/    (规格书 + STEP + 硬件图纸 + 测试报告)
+│   ├── RMM6562/    (规格书 + STEP + 硬件图纸 + 测试报告)
+│   └── RMM5552/    (规格书 + STEP + 测试报告)
 ├── LICENSE
 ├── LICENSES.md
 ├── README.md

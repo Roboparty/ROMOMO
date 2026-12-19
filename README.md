@@ -33,10 +33,10 @@ RMM series joint modules with dual encoders. `2E` models support dual CAN FD / E
 
 | Model | Dimensions / Weight | Gear Ratio | Rated / Peak Speed | Rated / Peak Torque | Resources |
 |---|---|---:|---:|---:|---|
-| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22 | 80/130RPM | 44/160N·m | [Spec](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [Hardware drawings](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [Load test](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.en.xlsx) |
-| [**RMM8463-2E**](modules/RMM8463/) | Φ84×63mm · &lt;800g | 20 | 60/155RPM | 20/68N·m | [Spec](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [Hardware drawings](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [Load test](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.en.xlsx) |
-| [**RMM6562-2E**](modules/RMM6562/) | Φ65×62mm · &lt;520g | 19.5 | 60/200RPM | 10/35N·m | [Spec](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [Hardware drawings](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [Load test](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.en.xlsx) |
-| [**RMM5552-2C**](modules/RMM5552/) | Φ55×52mm · &lt;380g | 36 | 153/189RPM | 9/30N·m | [Spec](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [Load test](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.en.xlsx) |
+| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22 | 80/130RPM | 44/160N·m | [Spec](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [Hardware drawings](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [Test report](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.en.xlsx) |
+| [**RMM8463-2E**](modules/RMM8463/) | Φ84×63mm · &lt;800g | 20 | 60/155RPM | 20/68N·m | [Spec](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [Hardware drawings](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [Test report](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.en.xlsx) |
+| [**RMM6562-2E**](modules/RMM6562/) | Φ65×62mm · &lt;520g | 19.5 | 60/200RPM | 10/35N·m | [Spec](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [Hardware drawings](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [Test report](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.en.xlsx) |
+| [**RMM5552-2C**](modules/RMM5552/) | Φ55×52mm · &lt;380g | 36 | 153/189RPM | 9/30N·m | [Spec](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [Test report](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.en.xlsx) |
 
 > Parameters above are official nominal values, with dimensions rounded to the nearest millimeter. Peak ratings describe short-duration operation. For mechanical design and electrical selection, refer to the specification sheet of each model in [`modules/`](modules/).
 >
@@ -75,7 +75,7 @@ Integrate the modules into your own control programs: enable/disable modules ove
 
 | Directory | Contents |
 |---|---|
-| [`modules/`](modules/) | Specs, STEP models, and load test reports for all 4 modules, plus hardware drawings for RMM10062, RMM8463, and RMM6562 |
+| [`modules/`](modules/) | Specs, STEP models, and test reports for all 4 modules, plus hardware drawings for RMM10062, RMM8463, and RMM6562 |
 | [`docs/`](docs/) | Connection guides, CAN FD protocol manual, RoboDrive user manual, hardware introduction, and firmware upgrade troubleshooting |
 
 <details>
@@ -97,10 +97,10 @@ ROMOMO/
 │   ├── Quick-Start-Serial.zh-CN.pdf
 │   └── RMM-Hardware-Introduction-V1.0.docx
 ├── modules/
-│   ├── RMM10062/   (spec + STEP + hardware drawings + load test reports)
-│   ├── RMM8463/    (spec + STEP + hardware drawings + load test reports)
-│   ├── RMM6562/    (spec + STEP + hardware drawings + load test reports)
-│   └── RMM5552/    (spec + STEP + load test reports)
+│   ├── RMM10062/   (spec + STEP + hardware drawings + test reports)
+│   ├── RMM8463/    (spec + STEP + hardware drawings + test reports)
+│   ├── RMM6562/    (spec + STEP + hardware drawings + test reports)
+│   └── RMM5552/    (spec + STEP + test reports)
 ├── LICENSE
 ├── LICENSES.md
 ├── README.md
