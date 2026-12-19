@@ -34,13 +34,13 @@ RMM 系列关节模组，采用双编码器。`2E` 型号支持 CAN FD / EtherCA
 
 | 型号                                   | 尺寸 / 重量              | 减速比  | 额定 / 峰值转速  | 额定 / 峰值转矩 | 资料                                                                                                                                                                         |
 | ------------------------------------ | -------------------- | ----: | ----------: | ---------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22   | 80/130RPM  | 44/160N·m | [规格书](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [硬件图纸](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.zh-CN.xlsx) |
-| [**RMM8463-2E**](modules/RMM8463/)   | Φ84×63mm · &lt;800g  | 20   | 60/155RPM  | 20/68N·m  | [规格书](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [硬件图纸](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
-| [**RMM6562-2E**](modules/RMM6562/)   | Φ65×62mm · &lt;520g    | 19.5 | 60/200RPM  | 10/35N·m  | [规格书](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [硬件图纸](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.zh-CN.xlsx)       |
-| [**RMM5552-2C**](modules/RMM5552/)   | Φ55×52mm · &lt;380g     | 36   | 153/189RPM | 9/30N·m   | [规格书](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [测试报告](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.zh-CN.xlsx)       |
+| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22   | 80/130RPM  | 44/160N·m | [规格书](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [硬件图纸](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM10062/test/zh-CN/) |
+| [**RMM8463-2E**](modules/RMM8463/)   | Φ84×63mm · &lt;800g  | 20   | 60/155RPM  | 20/68N·m  | [规格书](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [硬件图纸](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM8463/test/zh-CN/)       |
+| [**RMM6562-2E**](modules/RMM6562/)   | Φ65×62mm · &lt;520g    | 19.5 | 60/200RPM  | 10/35N·m  | [规格书](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [硬件图纸](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [测试报告](modules/RMM6562/test/zh-CN/)       |
+| [**RMM5552-2C**](modules/RMM5552/)   | Φ55×52mm · &lt;380g     | 36   | 153/189RPM | 9/30N·m   | [规格书](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [测试报告](modules/RMM5552/test/zh-CN/)       |
 
 
-> 以上为各型号官方标称参数，外形尺寸取整到毫米；峰值参数对应短时工况。具体结构加工与电气选型请参考 [`modules/`](modules/) 目录中对应型号的规格书。
+> 以上为各型号官方标称参数，外形尺寸取整到毫米；峰值参数对应短时工况。各型号的**规格书**用于查看官方标称参数，**测试报告**包含更详细的测试数据和结果。
 >
 > EDU 系列模组详情请参阅 [ROMOMO-edu](https://github.com/Roboparty/ROMOMO-edu)。
 

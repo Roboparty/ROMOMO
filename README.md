@@ -33,12 +33,12 @@ RMM series joint modules with dual encoders. `2E` models support dual CAN FD / E
 
 | Model | Dimensions / Weight | Gear Ratio | Rated / Peak Speed | Rated / Peak Torque | Resources |
 |---|---|---:|---:|---:|---|
-| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22 | 80/130RPM | 44/160N·m | [Spec](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [Hardware drawings](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [Test report](modules/RMM10062/RMM10062-2E-Load-Test-Report-V1.0.en.xlsx) |
-| [**RMM8463-2E**](modules/RMM8463/) | Φ84×63mm · &lt;800g | 20 | 60/155RPM | 20/68N·m | [Spec](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [Hardware drawings](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [Test report](modules/RMM8463/RMM8463-2E-Load-Test-Report-V1.0.en.xlsx) |
-| [**RMM6562-2E**](modules/RMM6562/) | Φ65×62mm · &lt;520g | 19.5 | 60/200RPM | 10/35N·m | [Spec](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [Hardware drawings](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [Test report](modules/RMM6562/RMM6562-2E-Load-Test-Report-V1.0.en.xlsx) |
-| [**RMM5552-2C**](modules/RMM5552/) | Φ55×52mm · &lt;380g | 36 | 153/189RPM | 9/30N·m | [Spec](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [Test report](modules/RMM5552/RMM5552-2C-Load-Test-Report-V1.0.en.xlsx) |
+| [**RMM10062-2E**](modules/RMM10062/) | Φ100×62mm · &lt;1260g | 22 | 80/130RPM | 44/160N·m | [Spec](modules/RMM10062/RMM10062-2E-Spec-V1.0.pdf) · [STEP](modules/RMM10062/RMM10062-2E-V1.0.STEP) · [Hardware drawings](modules/RMM10062/RMM10062-2E-Hardware-Drawings.pdf) · [Test reports](modules/RMM10062/test/en/) |
+| [**RMM8463-2E**](modules/RMM8463/) | Φ84×63mm · &lt;800g | 20 | 60/155RPM | 20/68N·m | [Spec](modules/RMM8463/RMM8463-2E-Spec-V1.0.pdf) · [STEP](modules/RMM8463/RMM8463-2E-V1.0.STEP) · [Hardware drawings](modules/RMM8463/RMM8463-2E-Hardware-Drawings.pdf) · [Test reports](modules/RMM8463/test/en/) |
+| [**RMM6562-2E**](modules/RMM6562/) | Φ65×62mm · &lt;520g | 19.5 | 60/200RPM | 10/35N·m | [Spec](modules/RMM6562/RMM6562-2E-Spec-V1.0.pdf) · [STEP](modules/RMM6562/RMM6562-2E-V1.0.STEP) · [Hardware drawings](modules/RMM6562/RMM6562-2E-Hardware-Drawings.pdf) · [Test reports](modules/RMM6562/test/en/) |
+| [**RMM5552-2C**](modules/RMM5552/) | Φ55×52mm · &lt;380g | 36 | 153/189RPM | 9/30N·m | [Spec](modules/RMM5552/RMM5552-2C-Spec-V1.0.pdf) · [STEP](modules/RMM5552/RMM5552-2C-V1.0.STEP) · [Test reports](modules/RMM5552/test/en/) |
 
-> Parameters above are official nominal values, with dimensions rounded to the nearest millimeter. Peak ratings describe short-duration operation. For mechanical design and electrical selection, refer to the specification sheet of each model in [`modules/`](modules/).
+> Parameters above are official nominal values, with dimensions rounded to the nearest millimeter. Peak ratings describe short-duration operation. Refer to each model's **Spec** for official nominal parameters and the **Test report** for detailed test data and results.
 >
 > For details on EDU series joint modules, see [ROMOMO-edu](https://github.com/Roboparty/ROMOMO-edu).
 
