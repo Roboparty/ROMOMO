@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/c0934fdf-b29b-4da0-8547-d2da3f05c657
 
 ## 关节模组
 
-RMM 系列关节模组，采用双编码器。`2E` 型号支持 CAN FD / EtherCAT 双总线与中空走线，`2C` 型号支持 CAN FD。
+RMM 系列关节模组采用双编码器。`2E` 型号支持 CAN FD / EtherCAT 双总线，`2C` 型号支持 CAN FD。
 
 
 | 型号                                   | 尺寸 / 重量              | 减速比  | 额定 / 峰值转速  | 额定 / 峰值转矩 | 资料                                                                                                                                                                         |

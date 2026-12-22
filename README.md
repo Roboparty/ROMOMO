@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/838467ad-2f95-4025-b600-2b2936c11b17
 
 ## Joint Modules
 
-RMM series joint modules with dual encoders. `2E` models support dual CAN FD / EtherCAT buses and hollow-shaft routing; `2C` models support CAN FD.
+RMM series joint modules with dual encoders. `2E` models support CAN FD / EtherCAT dual-bus connectivity; `2C` models support CAN FD.
 
 | Model | Dimensions / Weight | Gear Ratio | Rated / Peak Speed | Rated / Peak Torque | Resources |
 |---|---|---:|---:|---:|---|
